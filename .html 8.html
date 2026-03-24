@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beautiful Islands of the World</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(to right, #e0f7fa, #ffffff);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  color: white;
+  background: linear-gradient(to right, #006064, #00acc1);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  transition: 0.4s;
+}
+
+/* ✅ SAME SIZE IMAGES */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+  filter: brightness(70%) contrast(120%);
+}
+
+.overlay {
+  position: absolute;
+  bottom: -100%;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 15px;
+  transition: 0.4s;
+}
+
+.card:hover .overlay {
+  bottom: 0;
+}
+
+.card:hover {
+  box-shadow: 0 0 20px #00acc1;
+  border: 2px solid #4dd0e1;
+}
+
+#contact {
+  text-align: center;
+  padding: 20px;
+  color: white;
+  background: linear-gradient(to right, #00acc1, #006064);
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav>
+  <h2>Island Paradise</h2>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Gallery -->
+<section class="gallery" id="gallery">
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYi3UqEIYbbb3nySN5DVzpXTRXBvw4apDynw&s" alt="Bora Bora">
+    <div class="overlay">
+      <h3>Bora Bora</h3>
+      <p>A tropical paradise with turquoise lagoons and luxury villas.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://static.bangkokpost.com/media/content/20221212/c1_2458749.jpg" alt="Maldives">
+    <div class="overlay">
+      <h3>Maldives</h3>
+      <p>Famous for clear waters, white beaches, and coral reefs.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://thumbs.dreamstime.com/b/collage-bali-indonesia-travel-images-my-photos-collage-bali-indonesia-travel-images-my-photos-nature-architecture-131479983.jpg" alt="Bali">
+    <div class="overlay">
+      <h3>Bali</h3>
+      <p>An island rich in culture, beaches, and natural beauty.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo7NuGYrMA_5zNjLSTOPWQlq3DeMD6a-JcSg&s" alt="Santorini">
+    <div class="overlay">
+      <h3>Santorini</h3>
+      <p>Known for white houses and stunning sunsets.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://olliewattsphotography.com/wp-content/uploads/photography-locations-in-the-sechelles-blog.png" alt="Seychelles">
+    <div class="overlay">
+      <h3>Seychelles</h3>
+      <p>Exotic islands with granite rocks and blue waters.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://www.temptationtours.com/wp-content/uploads/2021/06/4-colors-of-sand-1024x580.jpg" alt="Maui">
+    <div class="overlay">
+      <h3>Maui</h3>
+      <p>A Hawaiian island with waterfalls and scenic beauty.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://media.licdn.com/dms/image/v2/D4D22AQECOkrC3dEjqA/feedshare-shrink_800/feedshare-shrink_800/0/1704844359788?e=2147483647&v=beta&t=62nxLx4HVIf7VJzc2Yo4OvNblVPwDSfGOdWB0Tg7jVE" alt="Lakshadweep">
+    <div class="overlay">
+      <h3>Lakshadweep</h3>
+      <p>Lakshadweep, India's smallest Union Territory, is an archipelago consisting of 36 islands</p>
+    </div>
+  </div>
+
+ <div class="card">
+    <img src="https://images.timesnownews.com/thumb/msid-152374437,width-1280,height-720,resizemode-75/152374437.jpg" alt="Barren Island">
+    <div class="overlay">
+      <h3>Barren Island</h3>
+      <p>Site of India’s only active volcano.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: islands@explore.com</p>
+</section>
+
+</body>
+</html>
